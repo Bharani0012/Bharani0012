@@ -67,7 +67,6 @@
 - Retrieval-Augmented Generation (RAG)
 - LLM Integrations
 - OpenAI API
-- Vector Databases
 - Ollama
 
 ---

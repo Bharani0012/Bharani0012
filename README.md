@@ -1,18 +1,5 @@
 # Bharanitharan Moorthi
 
-<p align="center">
-  <a href="#about-me">ABOUT ME</a> ·
-  <a href="#what-i-work-on">WHAT I DO</a> ·
-  <a href="#technology-stack">TECH STACK</a> ·
-  <a href="#what-im-building">PROJECTS</a> ·
-  <a href="#engineering-principles">PRINCIPLES</a> ·
-  <a href="#system-thinking">SYSTEM THINKING</a> ·
-  <a href="#current-direction">DIRECTION</a> ·
-  <a href="#connect">CONNECT</a>
-</p>
-
----
-
 ### Building real-world products, engineering full-stack systems, and exploring scalable architectures
 
 ---
